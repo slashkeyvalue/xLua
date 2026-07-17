@@ -1,12 +1,15 @@
 fileFormatVersion: 2
 guid: 2d65468f3356ca741b3fbebea91dfb6c
-timeCreated: 1451443249
-licenseType: Pro
 PluginImporter:
-  serializedVersion: 1
+  externalObjects: {}
+  serializedVersion: 3
   iconMap: {}
   executionOrder: {}
+  defineConstraints: []
   isPreloaded: 0
+  isOverridable: 0
+  isExplicitlyReferenced: 0
+  validateReferences: 1
   platformData:
     Any:
       enabled: 0
@@ -16,7 +19,7 @@ PluginImporter:
       settings:
         DefaultValueInitialized: true
     iOS:
-      enabled: 1
+      enabled: 0
       settings: {}
   userData: 
   assetBundleName: 
